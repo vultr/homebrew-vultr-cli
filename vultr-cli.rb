@@ -5,12 +5,12 @@
 class VultrCli < Formula
   desc "Official command-line tool for Vultr services"
   homepage "https://github.com/vultr/vultr-cli"
-  version "3.11.0"
+  version "3.12.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/vultr/vultr-cli/releases/download/v3.11.0/vultr-cli_v3.11.0_macOs_amd64.tar.gz"
-      sha256 "840613f8ccf0162e01b423c85fc6dced2c9aadf6a688987451a20f598902ea43"
+      url "https://github.com/vultr/vultr-cli/releases/download/v3.12.0/vultr-cli_v3.12.0_macOs_amd64.tar.gz"
+      sha256 "912338988ad9e5bb1e2f38726c96aa0f1a89214a348dda88463a501417a55aa3"
 
       define_method(:install) do
         bin.install "vultr-cli"
@@ -18,8 +18,8 @@ class VultrCli < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/vultr/vultr-cli/releases/download/v3.11.0/vultr-cli_v3.11.0_macOs_arm64.tar.gz"
-      sha256 "abec4b083b97df2a5287618131cf1b0acb933e3d67d391339bc21d3da2ccc8b0"
+      url "https://github.com/vultr/vultr-cli/releases/download/v3.12.0/vultr-cli_v3.12.0_macOs_arm64.tar.gz"
+      sha256 "8ffe0bf3cfc825c9fa9f768ebd470d0959c4e563cafc4066ee7ed9e6a60ceaed"
 
       define_method(:install) do
         bin.install "vultr-cli"
@@ -30,24 +30,24 @@ class VultrCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/vultr/vultr-cli/releases/download/v3.11.0/vultr-cli_v3.11.0_linux_amd64.tar.gz"
-      sha256 "c7794d06cca80c41d2b42b692d040f62245c76bac86e3ed8fa08004e163c8935"
+      url "https://github.com/vultr/vultr-cli/releases/download/v3.12.0/vultr-cli_v3.12.0_linux_amd64.tar.gz"
+      sha256 "18f33787c77caea7df3509237c52b991ea900295abc1f091483452f52bda7968"
       define_method(:install) do
         bin.install "vultr-cli"
         prefix.install_metafiles
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/vultr/vultr-cli/releases/download/v3.11.0/vultr-cli_v3.11.0_linux_arm32-v6.tar.gz"
-      sha256 "7bcdc8f76a4d25de45f1014583c7f8937415ef11f41e6ef7ab8942975234a1c3"
+      url "https://github.com/vultr/vultr-cli/releases/download/v3.12.0/vultr-cli_v3.12.0_linux_arm32-v6.tar.gz"
+      sha256 "ab58f51070fb1b31519bc4429fea3c96bb414606f2e08032d46d8e46697bf9e3"
       define_method(:install) do
         bin.install "vultr-cli"
         prefix.install_metafiles
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/vultr/vultr-cli/releases/download/v3.11.0/vultr-cli_v3.11.0_linux_arm64.tar.gz"
-      sha256 "7112253bb09cefdbc2a7ff5bc90d9f4be788e4f2843ff86837c1b5f20a50b9ac"
+      url "https://github.com/vultr/vultr-cli/releases/download/v3.12.0/vultr-cli_v3.12.0_linux_arm64.tar.gz"
+      sha256 "9cac36ad8ff8e8ef3dc7aad959b520bcbe537f76f0461b608ced68285fe643b9"
       define_method(:install) do
         bin.install "vultr-cli"
         prefix.install_metafiles
